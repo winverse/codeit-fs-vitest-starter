@@ -24,7 +24,7 @@
 git clone https://github.com/winverse/codeit-fs-vitest-starter.git
 cd codeit-fs-vitest-starter
 pnpm install
-pnpm run typecheck
+pnpm typecheck
 ```
 
 `typecheck`가 오류 없이 끝나면 시작 준비가 완료된 것입니다. 아직 `test/` 폴더와 `vitest.config.ts`가 없는 상태가 정상입니다.
