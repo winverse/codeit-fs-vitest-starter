@@ -9,7 +9,6 @@
 - Express, Prisma, Zod와 awilix로 만든 캠핑 플래너 서버가 준비되어 있습니다. `src/`의 코드는 앞 토픽에서 완성한 코드와 같습니다.
 - 앞 토픽의 완성 코드에 테스트를 위한 설정만 더했습니다.
   - `tsconfig.json`이 `test/` 폴더의 TypeScript 파일도 타입 검사합니다.
-  - `env/.env.test.example`에 테스트 실행에 사용할 환경 변수의 예시가 있습니다. 데이터베이스 이름은 개발 데이터베이스와 다른 `camping_planner_test`입니다. 교재를 따라 이 파일을 복사해 `env/.env.test`를 만들고 사용자와 비밀번호를 바꿉니다.
   - `.gitignore`가 테스트 커버리지 결과 폴더 `coverage`와 직접 만든 `env/.env.test`를 Git과 Prettier 검사 대상에서 뺍니다.
 - Vitest와 테스트 파일은 아직 없습니다.
 
