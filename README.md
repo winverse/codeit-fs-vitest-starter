@@ -24,7 +24,7 @@
 ```bash
 git clone https://github.com/winverse/codeit-fs-vitest-starter.git
 cd codeit-fs-vitest-starter
-pnpm install --frozen-lockfile
+pnpm install
 pnpm run typecheck
 ```
 
